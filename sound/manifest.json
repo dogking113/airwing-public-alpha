@@ -8,28 +8,40 @@
    "sha256": "7a4c8b31c4c7bfb5e84f0e9fd198fbd37d4bd0be384c73a87cb0be794793dc48"
   },
   {
-   "file": "voice_254a19e5.pak",
+   "file": "voice_a5061146.pak",
    "kind": "voice",
-   "bytes": 8545415,
-   "sha256": "254a19e52cb6b98fb61712d46e6fcaa49d9c32bdb8a230687f2dc1ec27a67e29"
+   "bytes": 8545186,
+   "sha256": "a5061146c896b515c668aeb4803766ad0b223f00eba990aef3bbc1c806e9a9b2"
   },
   {
-   "file": "voice_8370a432.pak",
+   "file": "voice_1d6a8c64.pak",
    "kind": "voice",
-   "bytes": 8547477,
-   "sha256": "8370a432c8130b644deb4a09f4eb41a8d1ef405dce89ee9c59fe09511f815a11"
+   "bytes": 8547502,
+   "sha256": "1d6a8c643fa406739daab36f46b39b66d9e11aaf4839666bca7330543e914254"
   },
   {
-   "file": "voice_80aba715.pak",
+   "file": "voice_e52debd0.pak",
    "kind": "voice",
-   "bytes": 8473337,
-   "sha256": "80aba715be01f00c2c5f784f1e351f7ce6e9bafdebaaddbdd552c8dce33939c5"
+   "bytes": 8471916,
+   "sha256": "e52debd0744f10cca225f63d8d2a84b8045b99672033596772807f386e4f4bb1"
   },
   {
    "file": "voice_c66923b6.pak",
    "kind": "voice",
    "bytes": 108605,
    "sha256": "c66923b6048931c88e6e194cc8d2de3ee9694eeb004502da7565317072324031"
+  },
+  {
+   "file": "voice_907896c4.pak",
+   "kind": "voice",
+   "bytes": 336505,
+   "sha256": "907896c4e5d6038cecd56f99d89e75b9d09d7cfdb8be16dfa503647bbfa984d1"
+  },
+  {
+   "file": "voice_5b41911a.pak",
+   "kind": "voice",
+   "bytes": 267447,
+   "sha256": "5b41911a485fd1512de765fd23ee5b126c0bb72da73edf01bdb1a9ccb038c9ec"
   },
   {
    "file": "voice_mp3_e9f1c622.pak",
@@ -121,7 +133,21 @@
    "bytes": 283119,
    "sha256": "dcb2d9afb2357472e6b2f204c8a775c82b7572fe3ded94ba2eb08f9d5e9a1562",
    "codec": "mp3"
+  },
+  {
+   "file": "voice_mp3_bacfa590.pak",
+   "kind": "voice",
+   "bytes": 1007235,
+   "sha256": "bacfa59054a27d0bdbd83c511f3d322c6a660eecddbfcba7653530fe6d24d51e",
+   "codec": "mp3"
+  },
+  {
+   "file": "voice_mp3_c39ba3ea.pak",
+   "kind": "voice",
+   "bytes": 889050,
+   "sha256": "c39ba3ea413c17a49e63c2c312ffc4d952997f48e9a7816746e1da1ebc448bc0",
+   "codec": "mp3"
   }
  ],
- "total": 28228605
+ "total": 28830932
 }
