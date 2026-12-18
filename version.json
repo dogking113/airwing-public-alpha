@@ -1,13 +1,13 @@
 {
-  "ver": "알파 0.71",
-  "version": "알파 0.71",
+  "ver": "알파 0.72",
+  "version": "알파 0.72",
   "kind": "demo",
   "img": "inline",
-  "commit": "",
-  "built": "2026-12-15T22:35:31.215Z",
-  "htmlBytes": 32783963,
-  "soundFiles": 61,
-  "soundBytes": 228055100,
+  "commit": "7cc26733",
+  "built": "2026-12-18T14:56:09.911Z",
+  "htmlBytes": 33394904,
+  "soundFiles": 58,
+  "soundBytes": 202488871,
   "imgFiles": 0,
   "imgBytes": 0
 }
