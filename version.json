@@ -3,11 +3,11 @@
   "version": "알파 0.74",
   "kind": "demo",
   "img": "inline",
-  "commit": "66fcc622",
-  "built": "2026-12-24T09:45:24.170Z",
-  "htmlBytes": 37403317,
-  "soundFiles": 80,
-  "soundBytes": 204795445,
+  "commit": "95a792fa",
+  "built": "2026-12-25T02:33:07.370Z",
+  "htmlBytes": 38798930,
+  "soundFiles": 82,
+  "soundBytes": 211106505,
   "imgFiles": 0,
   "imgBytes": 0
 }
